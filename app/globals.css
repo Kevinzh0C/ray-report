@@ -25,3 +25,8 @@ body {
   font-family: 'PingFang SC','Hiragino Sans GB',-apple-system,'Helvetica Neue',sans-serif;
   -webkit-font-smoothing: antialiased;
 }
+.section-card { transition: border-color .2s, transform .15s; }
+.section-card:hover { transform: translateY(-2px); }
+.section-card-daily:hover  { border-color: rgba(129,140,248,.45) !important; }
+.section-card-weekly:hover { border-color: rgba(52,211,153,.45) !important; }
+.section-card-monthly:hover{ border-color: rgba(251,146,60,.45) !important; }
