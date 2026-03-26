@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:        #0b1120;
+  --surface:   #111827;
+  --surface-2: #161f30;
+  --border:    #1f2d3d;
+  --border-2:  #243447;
+  --text-1:    #f0f4f8;
+  --text-2:    #8898aa;
+  --text-3:    #4a5568;
+  --purple:    #818cf8;
+  --purple-bg: #1a1b3a;
+  --green:     #34d399;
+  --green-bg:  #0d2318;
+  --orange:    #fb923c;
+  --orange-bg: #2a1500;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text-1);
+  font-family: 'PingFang SC','Hiragino Sans GB',-apple-system,'Helvetica Neue',sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
